@@ -1,0 +1,96 @@
+@import url('https://v1.fontapi.ir/css/Homa');
+body{
+    background-color: #d9ecec;
+}
+.topMenu{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    background-color:white;
+}
+.logoImage{
+    position: center;
+    width:150px;
+    float:right;
+    padding:0px 10px 50px 10px;
+}
+.btnRegister{
+    position: absolute;
+    left: 10px;
+    top: 0;
+    background-color:  #848080;
+    color: black;
+    width: 140px;
+    border: none;
+    border-radius: 10px;
+    height: 40px;
+    font-weight: bold;
+    font-size: 14px;
+    margin:30px 10px 5px 20px;
+}
+.serchBox{
+    float: right;
+    text-align: center;
+    width: 50%;
+    margin: 30px auto auto;
+}
+.searchForm input[type=text]{
+    padding: 7px 10px;
+    border: 1px solid #9b9995;
+    outline: none;
+    border-bottom-right-radius: 5px;
+    border-top-right-radius: 5px;
+    width: 80%;
+    float: right;
+    box-sizing: border-box;
+    height: 35px;
+}
+.searchForm button[type=submit]{
+    background-color: #848080;
+    border:none;
+    border-bottom-left-radius: 5px;
+    border-top-left-radius: 5px;
+    float: right;
+    box-sizing: border-box;
+    height: 35px
+}
+.basket{
+    padding:3px 30px 10px 10px ;
+    margin:30px 250px 70px 180px;
+}
+.topMenu1{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100px;
+    margin: 100px 100px 150px 0px;
+}
+.ul1 {
+    list-style-type: none;
+    margin:0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333;
+}
+
+.li1 {
+    float: right;
+}
+
+.li-a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+.li-a:hover {
+    background-color: #111;
+}
+
+
+
+

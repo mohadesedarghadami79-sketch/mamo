@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="login.css" type="text/css" rel="stylesheet">
+</head>
+<body>
+<div class="loginBox" style="" id="loginBox">
+
+    <form>
+        <div class="title">
+            <h3>ورود به حساب کاربری</h3>
+        </div>
+        <div>
+            <div class="newAccount">
+                <span>آیا نیاز به حساب جدید دارید؟</span>
+                <a href="sbtName.html" class="createNewAccount">ایجاد حساب جدید</a>
+
+            </div>
+            <label>ایمیل</label>
+            <input type="text" class="cotrol" placeholder="ایمیل خود را وارد کنید">
+        </div>
+        <div style="margin-top: 10px">
+            <div class="newAccount">
+            </div>
+            <label>کلمه عبور</label>
+        </div>
+        <div class="control-box">
+            <input type="password" id="password" class="control-element" placeholder="کلمه عبور وارد کنید">
+            <a href="javascript:void (0)" onclick="showpassword()" style="text-decoration: none; color: black">
+                <i class="material-icons showpasswordicon " id="iconshow">
+                    visibility_off
+                </i>
+            </a>
+            <a href="javascript:void (0)" onclick="hidepassword()" style="text-decoration: none">
+                <i class="material-icons showpasswordicon" style="display: none; color: black" id="iconHide">
+                    remove_red_eye
+                </i>
+            </a>
+        </div>
+        <div>
+            <input type="submit"value="ورود"class="btnlogin">
+        </div>
+        <div>
+            <a href="" class="createNewAccount">فراموشی رمز</a>
+        </div>
+
+    </form>
+    <div class="showloginBoxBTN" onclick="closeLoginBox()">
+
+    </div>
+    <a href="javascript:void (0)" onclick="closeLoginBox()" style="position: absolute;left: 10px;top:10px">
+        <i class="material-icons closeBtn">
+            close
+        </i>
+    </a>
+</div>
+<script>
+    function closeLoginBox(){
+        let loginBox= document.getElementById('loginBox')
+        loginBox.style.marginTop=loginBox.style.marginTop==="-460px"?"30px":"-460px"
+
+    }
+    function  showpassword(){
+        document.getElementById('password').type='text';
+        document.getElementById('iconHide').style.display="block"
+        document.getElementById('iconshow').style.display="none"
+    }
+    function  Hidepassword(){
+        document.getElementById('password').type='password';
+        document.getElementById('iconHide').style.display="none"
+        document.getElementById('iconshow').style.display="block"
+    }
+</script>
+</body>
+</html>

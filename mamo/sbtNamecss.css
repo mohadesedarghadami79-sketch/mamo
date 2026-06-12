@@ -1,0 +1,65 @@
+body{
+    background-color:  #d9ecec;
+}
+label{
+    font-size: 20px;
+}
+.label-footer{
+   float: right;
+}
+.title{
+    text-align: right;
+    margin: 40px 0;
+}
+.cotrol{
+    width: 100%;
+    border: 1px solid #b3b3b1;
+    padding: 15px 10px;
+    border-radius: 3px;
+    box-shadow: 0 0 5px #d1d1cf;
+    text-align: center;
+}
+.sbtName{
+    position: relative;
+    background-color: white;
+    margin: 30px auto 10px;
+    width: 500px;
+    text-align: center;
+    border: 1px solid #b3b3b1;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #cec485;
+    transition: 2s;
+}
+.closeBtn{
+    position: absolute;
+    left: 10px;
+    top: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    text-shadow: 0 0 2px black;
+    color:  #848080;
+}
+.closeBtn:hover{
+    font-size: 24px;
+    color:#0b0a0a;
+    text-shadow: 0 0 0 black;
+}
+.btnsbtname{
+    width: 100%;
+    background-color: #6c726c;
+    color: white;
+    border-radius: 50px;
+    padding: 15px 0;
+    font-size: 20px;
+    margin: 20px 0;
+    border-width: 0;
+    cursor: pointer;
+}
+.btnsbtname:hover{
+    background-color: #a6aca3;
+}
+.text-blue{
+    color: #3232c0;
+text-decoration: none;
+}
